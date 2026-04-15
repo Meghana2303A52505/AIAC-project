@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Email Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>📧 Smart Email Generator</h1>
+    <p>Create clean and professional emails instantly.</p>
+
+    <form id="emailForm">
+
+      <label>Email Type</label>
+      <select id="emailType" required>
+        <option value="">Select</option>
+        <option value="leave">Leave Request</option>
+        <option value="thank-you">Thank You</option>
+        <option value="follow-up">Follow Up</option>
+        <option value="invitation">Invitation</option>
+      </select>
+
+      <label>Tone</label>
+      <select id="tone" required>
+        <option value="professional">Professional</option>
+        <option value="friendly">Friendly</option>
+      </select>
+
+      <label>Subject</label>
+      <input type="text" id="subject">
+
+      <label>Recipient</label>
+      <input type="text" id="recipient" required>
+
+      <label>Details</label>
+      <textarea id="details" required></textarea>
+
+      <button type="submit">Generate Email</button>
+    </form>
+
+    <div class="result">
+      <h3>Subject</h3>
+      <p id="subjectText"></p>
+
+      <h3>Body</h3>
+      <!-- ✅ FIX: preserves spacing -->
+      <div id="bodyText"></div>
+
+      <button id="copyButton">Copy</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
